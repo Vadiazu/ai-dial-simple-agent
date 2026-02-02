@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables files
+.env
+.env.*
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# pip / cache
+pip-wheel-metadata/
+__pypackages__/
+
+# Testing
+.pytest_cache/
+
+# Type checkers / caches
+.mypy_cache/
+.pyright/
+.pylance/
+
+# Docker-mounted data and logs
+data/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
